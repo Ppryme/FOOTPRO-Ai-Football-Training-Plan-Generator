@@ -1,6 +1,6 @@
 import type { ComponentProps } from "react";
 import Spinner from "@/components/ui/Spinner";
-import { iconButtonClasses, type ButtonSize, type ButtonVariant } from "@/components/ButtonStyles";
+import { iconButtonClasses, type ButtonSize, type ButtonVariant } from "@/components/ui/ButtonStyles";
 
 export type IconButtonProps = Omit<ComponentProps<"button">, "aria-label"> & {
   /** Required: an icon-only button needs an accessible name. */
