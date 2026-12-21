@@ -30,13 +30,10 @@ self.addEventListener("activate", (event) => {
   );
 });
 
-// 3. Fetch: if a page navigation fails, show the offline page
+// 3. Fetch: if  page navigation fails
 self.addEventListener("fetch", (event) => {
   const { request } = event;
 
-  // Only handle page navigations. Everything else (API calls to Express,
-  // Supabase auth requests, images, scripts) goes straight to the network,
-  // so no user data is ever cached.
   if (request.mode !== "navigate") return;
 
   event.respondWith(
