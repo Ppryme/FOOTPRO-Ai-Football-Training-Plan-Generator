@@ -8,6 +8,8 @@ import { Field } from "@/components/ui/Field";
 import ModalClient from "./ModalClient";
 import Badge from "@/components/ui/Badge";
 import ToastDemo from "@/components/ui/ToastDemo";
+import LayoutDisplay from "@/components/layout/LayoutDisplay";
+
 
 export default function Home() {
   return (
@@ -98,6 +100,9 @@ export default function Home() {
           <Badge variant="mint">Default Badge</Badge>
           <ToastDemo />
         </div>
+
+
+        <LayoutDisplay />
       </main>
     </div>
   );

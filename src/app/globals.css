@@ -83,6 +83,20 @@
   }
 }
 
+
+@theme {
+  --animate-slide-in-left: slide-in-left 220ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes slide-in-left {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: none;
+    }
+  }
+}
+
 @layer base {
   body {
     background-color: var(--color-dark-bg);
