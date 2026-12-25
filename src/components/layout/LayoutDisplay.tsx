@@ -12,7 +12,7 @@ export default function LayoutDisplay() {
                 <h1>Layout Display</h1>
 
                 <TopBar title="hello" onMenuClick={() => {}} onSignOut={() => {}} user={{  name: "John Doe", email: "jdjdjdj@mail.com" }} />
-                <MobileSidebar open={false} onClose={() => {}} conversations={[]} />
+                <MobileSidebar open={true} onClose={() => {}} conversations={[]} />
                 <Sidebar conversations={[]} />
             </PageContainer>
         </div>
