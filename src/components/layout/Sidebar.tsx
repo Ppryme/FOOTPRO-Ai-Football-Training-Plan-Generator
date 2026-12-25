@@ -6,6 +6,7 @@ import { Dumbbell, Plus, X } from "lucide-react";
 import  IconButton  from "@/components/ui/IconButton";
 import { buttonClasses } from "@/components/ui/ButtonStyles";
 import SidebarItem from "@/components/layout/SidebarItem";
+import ConversationList from "@/components/chat/conversations/ConversationList";
 import {
   APP_NAME,
   NEW_PLAN_HREF,
@@ -72,28 +73,11 @@ export function SidebarContent({ conversations, onNavigate, onClose }: SidebarCo
         ))}
       </nav>
 
+
       <div className="mt-5 flex min-h-0 flex-1 flex-col">
         <h2 className="px-6 pb-2 text-xs font-medium text-text-dimmed">Recent plans</h2>
         <div className="min-h-0 flex-1 overflow-y-auto px-3 pb-3">
-          {conversations.length === 0 ? (
-            <p className="px-3 text-sm text-text-dimmed">Your generated plans will show up here.</p>
-          ) : (
-            <ul className="flex flex-col gap-1">
-              {conversations.map((c) => {
-                const href = `${NEW_PLAN_HREF}/${c.id}`;
-                return (
-                  <li key={c.id}>
-                    <SidebarItem
-                      href={href}
-                      label={c.title}
-                      active={pathname === href}
-                      onClick={onNavigate}
-                    />
-                  </li>
-                );
-              })}
-            </ul>
-          )}
+          <ConversationList conversations={conversations} onNavigate={onNavigate} />
         </div>
       </div>
     </div>
