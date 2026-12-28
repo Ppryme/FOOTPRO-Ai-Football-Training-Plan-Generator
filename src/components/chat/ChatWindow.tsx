@@ -55,7 +55,7 @@ export default function ChatWindow({
   const lastMessage = messages[messages.length - 1];
 
   return (
-    <div className="flex h-full flex-col">
+    <div className="flex h-full flex-col relative min-h-0 flex-1 overflow-y-auto overscroll-contain">
       <div ref={scrollRef} onScroll={handleScroll} className="min-h-0 flex-1 overflow-y-auto">
         <PageContainer
           size="narrow"

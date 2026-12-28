@@ -50,7 +50,7 @@ export default function AppShell({
   }
 
   return (
-    <div className="flex h-dvh overflow-hidden bg-dark-bg">
+    <div className="flex relative h-dvh overflow-hidden bg-dark-bg ">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-control focus:bg-primary focus:px-3 focus:py-2 focus:text-mint-950"

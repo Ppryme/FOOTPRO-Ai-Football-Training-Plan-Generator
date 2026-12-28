@@ -45,7 +45,7 @@ export default function ChatMessageActions({ text, onRegenerate }: ChatMessageAc
           <RefreshCw />
         </IconButton>
       )}
-      <span className="sr-only" aria-live="polite">
+      <span className="sr-only relative" aria-live="polite">
         {copied ? "Copied to clipboard" : ""}
       </span>
     </div>
