@@ -12,11 +12,11 @@ type TrainingSessionCardProps = {
 
 export default function TrainingSessionCard({ session, exercises, onSelectExercise }: TrainingSessionCardProps) {
   return (
-    <Card padding="md" className="flex flex-col gap-4">
-      <div className="flex items-start justify-between gap-3">
-        <div className="flex min-w-0 flex-col gap-0.5">
-          <h4 className="font-display text-base font-semibold">{session.day}</h4>
-          <p className="text-sm text-text-muted">{session.focus}</p>
+    <Card padding="none" className="flex min-w-0 flex-col gap-3.5 p-4 sm:gap-4 sm:p-6">
+      <div className="flex flex-wrap items-start justify-between gap-2 sm:gap-3">
+        <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+          <h4 className="font-display text-base font-semibold break-words">{session.day}</h4>
+          <p className="text-sm text-text-muted break-words">{session.focus}</p>
         </div>
         <SessionDuration minutes={session.durationMinutes} />
       </div>

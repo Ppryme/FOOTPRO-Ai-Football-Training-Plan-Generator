@@ -22,7 +22,7 @@ export default function BulletList({
     // role="list" keeps list semantics in Safari, which drops them when list-style is none
     <List role="list" className={cn("flex flex-col gap-2.5", className)}>
       {items.map((item, i) => (
-        <li key={`${i}-${item}`} className="flex gap-3 text-sm leading-6 text-text-main/85">
+        <li key={`${i}-${item}`} className="flex gap-2.5 text-sm leading-6 text-text-main/85 sm:gap-3">
           {ordered ? (
             <span
               aria-hidden="true"
@@ -35,7 +35,7 @@ export default function BulletList({
           ) : (
             <span aria-hidden="true" className="mt-2.25 size-1.5 shrink-0 rounded-full bg-primary" />
           )}
-          <span className="min-w-0 flex-1">{item}</span>
+          <span className="min-w-0 flex-1 break-words">{item}</span>
         </li>
       ))}
     </List>

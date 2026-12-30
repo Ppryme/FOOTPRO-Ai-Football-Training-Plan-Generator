@@ -21,7 +21,7 @@ export default function PositionOverview({
   return (
     <PlanSection title="Position overview" description="What the role demands and what you’re aiming for" icon={<Compass />}>
       <PositionRole position={position} roleDescription={roleDescription} />
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
         <PlayingPrinciples principles={playingPrinciples} />
         <PlanObjectives objectives={objectives} />
       </div>

@@ -8,7 +8,7 @@ export default function PerformanceTargets({ targets }: { targets: PerformanceTa
 
   return (
     <PlanSection title="Performance targets" description="Measurable goals to track your progress" icon={<Gauge />}>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
         {targets.map((target, i) => (
           <PerformanceTargetCard key={`${i}-${target.metric}`} target={target} />
         ))}

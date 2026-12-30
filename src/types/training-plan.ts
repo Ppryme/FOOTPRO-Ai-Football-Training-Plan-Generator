@@ -124,7 +124,7 @@ export type PositionTrainingPlan = {
   developmentAreas: DevelopmentArea[];
   exercises: Exercise[];
 
-  weeklySchedule?: TrainingSession[];
+  weeklySchedule?: TrainingSession[] | null;
 
   performanceTargets: PerformanceTarget[];
 

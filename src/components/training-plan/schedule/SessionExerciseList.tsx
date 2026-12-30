@@ -34,7 +34,7 @@ export default function SessionExerciseList({
               {i + 1}
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block truncate text-sm font-medium text-text-main">{exercise.name}</span>
+              <span className="block text-sm font-medium text-text-main line-clamp-2 sm:truncate">{exercise.name}</span>
               {summary && <span className="block text-xs text-text-dimmed">{summary}</span>}
             </span>
             {onSelectExercise && (
@@ -49,12 +49,12 @@ export default function SessionExerciseList({
               <button
                 type="button"
                 onClick={() => onSelectExercise(exercise.id)}
-                className="flex w-full items-center gap-3 px-3.5 py-2.5 text-left transition-colors hover:bg-white/[0.04] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
+                className="flex w-full items-center gap-2.5 px-3 py-2.5 text-left transition-colors hover:bg-white/[0.04] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary sm:gap-3 sm:px-3.5"
               >
                 {content}
               </button>
             ) : (
-              <div className="flex items-center gap-3 px-3.5 py-2.5">{content}</div>
+              <div className="flex items-center gap-2.5 px-3 py-2.5 sm:gap-3 sm:px-3.5">{content}</div>
             )}
           </li>
         );

@@ -14,24 +14,28 @@ export default function TrainingPlanHeader({ plan, actions }: TrainingPlanHeader
   const { level, trainingDaysPerWeek } = plan.inputs;
 
   return (
-    <Card variant="solid" padding="lg" className="relative flex flex-col gap-4 overflow-hidden border-primary/20">
+    <Card
+      variant="solid"
+      padding="none"
+      className="relative flex min-w-0 flex-col gap-3.5 overflow-hidden border-primary/20 p-4 sm:gap-4 sm:p-6 md:p-8"
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 -right-24 size-56 rounded-full bg-primary/10 blur-3xl"
       />
 
-      <div className="relative flex flex-wrap items-center gap-2">
+      <div className="relative flex flex-wrap items-center gap-1.5 sm:gap-2">
         <Badge variant="mint">{categoryLabels[plan.category]}</Badge>
-        <Badge variant="neutral">
+        <Badge variant="neutral" className="h-auto min-h-6 max-w-full whitespace-normal py-0.5 text-left">
           <span className="font-semibold text-text-main">{plan.position}</span>
           {positionLabels[plan.position]}
         </Badge>
       </div>
 
-      <h2 className="relative font-display text-2xl font-bold sm:text-3xl">{plan.title}</h2>
-      <p className="relative leading-7 text-text-muted">{plan.overview}</p>
+      <h2 className="relative font-display text-xl leading-snug font-bold break-words sm:text-3xl">{plan.title}</h2>
+      <p className="relative text-sm leading-6 text-text-muted sm:text-base sm:leading-7">{plan.overview}</p>
 
-      <div className="relative flex flex-wrap items-center gap-2">
+      <div className="relative flex flex-wrap items-center gap-1.5 sm:gap-2">
         <Badge className="capitalize">{level}</Badge>
         {trainingDaysPerWeek !== undefined && (
           <Badge>{trainingDaysPerWeek} days / week</Badge>

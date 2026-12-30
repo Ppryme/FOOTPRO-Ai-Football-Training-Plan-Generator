@@ -13,11 +13,11 @@ export default function ExerciseDetails({ sets, reps, durationMinutes }: Exercis
   if (stats.length === 0) return null;
 
   return (
-    <dl className="grid grid-cols-[repeat(auto-fit,minmax(5.5rem,1fr))] gap-2">
+    <dl className="grid grid-cols-[repeat(auto-fit,minmax(4.5rem,1fr))] gap-2">
       {stats.map((stat) => (
-        <div key={stat.label} className="rounded-control bg-white/4 px-3 py-2">
+        <div key={stat.label} className="min-w-0 rounded-control bg-white/4 px-2.5 py-2 sm:px-3">
           <dt className="text-xs text-text-dimmed">{stat.label}</dt>
-          <dd className="font-display text-lg font-semibold">{stat.value}</dd>
+          <dd className="font-display text-base font-semibold sm:text-lg">{stat.value}</dd>
         </div>
       ))}
     </dl>

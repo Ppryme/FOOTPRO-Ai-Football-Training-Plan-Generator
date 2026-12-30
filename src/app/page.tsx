@@ -14,9 +14,9 @@ import PlanPreviewPage from "@/components/PlanPreviewPage";
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between px-3 py-10 sm:px-8 sm:py-16 md:px-16 md:py-32 bg-white dark:bg-black sm:items-start">
     
-        <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+        <div className="mt-8 flex w-full flex-col flex-wrap gap-4 sm:flex-row">
         <Button variant="primary">Primary Button</Button>
           <Button variant="secondary">Secondary Button</Button>
           <Card variant="glass" padding="md">
@@ -30,7 +30,7 @@ export default function Home() {
           </IconButton>
         </div>
 
-        <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+        <div className="mt-8 flex w-full flex-col flex-wrap gap-4 sm:flex-row">
           <Input label="Example Input" placeholder="Type something..." />   <Button variant="primary">Submit</Button>
           <ModalClient />
           <Field id="1" label="Example Field" hint="This is a hint for the field." error="This is an error message." required>

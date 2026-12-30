@@ -9,11 +9,11 @@ type PositionRoleProps = {
 
 export default function PositionRole({ position, roleDescription }: PositionRoleProps) {
   return (
-    <Card padding="md" className="flex flex-col gap-2">
-      <h4 className="font-display text-base font-semibold">
+    <Card padding="none" className="flex min-w-0 flex-col gap-2 p-4 sm:p-6">
+      <h4 className="font-display text-base font-semibold break-words">
         Your role as a {positionLabels[position].toLowerCase()}
       </h4>
-      <p className="text-sm leading-6 text-text-muted">{roleDescription}</p>
+      <p className="text-sm leading-6 text-text-muted break-words">{roleDescription}</p>
     </Card>
   );
 }

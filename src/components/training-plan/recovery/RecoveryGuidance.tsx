@@ -15,7 +15,7 @@ export default function RecoveryGuidance({ recovery }: RecoveryGuidanceProps) {
 
   return (
     <PlanSection title="Recovery" description="Rest is part of the training" icon={<HeartPulse />}>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
         <SleepRecommendations items={sleep} />
         <RestRecommendations items={rest} />
       </div>

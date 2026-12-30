@@ -41,7 +41,7 @@ export default function TrainingPlanCard({ plan, onSave, saved, className }: Tra
   }
 
   return (
-    <article aria-label={plan.title} className={cn("flex flex-col gap-10", className)}>
+    <article aria-label={plan.title} className={cn("flex w-full min-w-0 flex-col gap-7 sm:gap-10", className)}>
       <TrainingPlanHeader
         plan={plan}
         actions={<TrainingPlanActions plan={plan} onSave={onSave} saved={saved} />}

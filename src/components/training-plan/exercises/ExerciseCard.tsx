@@ -22,21 +22,21 @@ export default function ExerciseCard({ exercise, expanded, onToggle, domId }: Ex
   const summary = exerciseSummary(exercise);
 
   return (
-    <Card id={domId} padding="none" className="scroll-mt-4 overflow-hidden">
+    <Card id={domId} padding="none" className="min-w-0 scroll-mt-4 overflow-hidden">
       <h4>
         <button
           type="button"
           aria-expanded={expanded}
           aria-controls={panelId}
           onClick={onToggle}
-          className="flex w-full items-start gap-3 p-4 text-left transition-colors hover:bg-white/3 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary sm:p-5"
+          className="flex w-full items-start gap-2.5 p-3.5 text-left transition-colors hover:bg-white/3 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary sm:gap-3 sm:p-5"
         >
           <span className="flex min-w-0 flex-1 flex-col gap-1.5">
             <span className="flex flex-wrap items-center gap-2">
-              <span className="font-display text-base font-semibold">{exercise.name}</span>
+              <span className="font-display text-base font-semibold break-words">{exercise.name}</span>
               <DevelopmentCategoryBadge category={exercise.category} size="sm" />
             </span>
-            <span className="text-sm leading-6 text-text-muted">{exercise.objective}</span>
+            <span className="text-sm leading-6 text-text-muted break-words">{exercise.objective}</span>
             {summary && <span className="text-xs text-text-dimmed">{summary}</span>}
           </span>
           <ChevronDown
@@ -57,7 +57,7 @@ export default function ExerciseCard({ exercise, expanded, onToggle, domId }: Ex
         )}
       >
         <div id={panelId} inert={!expanded} className="min-h-0 overflow-hidden">
-          <div className="flex flex-col gap-5 border-t border-dark-border p-4 sm:p-5">
+          <div className="flex flex-col gap-4 border-t border-dark-border p-3.5 sm:gap-5 sm:p-5">
             <ExerciseDetails
               sets={exercise.sets}
               reps={exercise.reps}

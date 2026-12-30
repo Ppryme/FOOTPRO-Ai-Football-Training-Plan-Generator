@@ -14,7 +14,7 @@ export default function NutritionGuidance({ nutrition }: NutritionGuidanceProps)
 
   return (
     <PlanSection title="Nutrition and hydration" description="Fuel for the work you’re putting in" icon={<Utensils />}>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
         <NutritionRecommendations items={recommendations} />
         <HydrationGuidance items={hydration} />
       </div>
