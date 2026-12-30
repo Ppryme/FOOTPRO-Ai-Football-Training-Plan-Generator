@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Button from "@/components/ui/Button";
 import IconButton from "@/components/ui/IconButton";
 import Card from "@/components/ui/Card";
@@ -9,6 +8,7 @@ import ModalClient from "./ModalClient";
 import Badge from "@/components/ui/Badge";
 import ToastDemo from "@/components/ui/ToastDemo";
 import LayoutDisplay from "@/components/layout/LayoutDisplay";
+import PlanPreviewPage from "@/components/PlanPreviewPage";
 
 
 export default function Home() {
@@ -43,6 +43,8 @@ export default function Home() {
 
 
         <LayoutDisplay />
+
+        <PlanPreviewPage />
       </main>
     </div>
   );
